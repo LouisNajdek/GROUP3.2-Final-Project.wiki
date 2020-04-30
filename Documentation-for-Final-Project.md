@@ -22,7 +22,7 @@ FW1 WAN IPv4 Address: 10.0.17.32
 
 FW1 LAN: 172.16.1.2 
 
-pfsense GUI admin password: Ch@mpl@1n!20
+
 # Domain Controllers
 Due to an error, we have DC3 instead of DC2
 
@@ -65,7 +65,7 @@ dc3 is now acting as a backup domain controller. On systems in the LAN set prima
 
 # MGMT 1
 
-Administrator Password: Ch@mpl@1n!20
+
 IPv4 Address: 172.16.1.14
 
 Install Remote Server Administration Tools
@@ -80,7 +80,7 @@ In DNS manager created forward and reverse lookup zones for dc1, mgmt1, and fw1.
 
 
 
-louis.najdek and louis.najdek-adm, both have Ch@mpl@1n!20 password
+
 
 
 ***
