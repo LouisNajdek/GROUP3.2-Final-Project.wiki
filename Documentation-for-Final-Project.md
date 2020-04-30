@@ -122,12 +122,6 @@ Hostname changed to ws1, IP address is set to DHCP
 
 IPv4 Address: 172.16.1.22
 
-***
-
-# util
-
-IPv4 Address: 172.16.1.15
-
 
 ***
 
