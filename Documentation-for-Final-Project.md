@@ -1,5 +1,7 @@
 # [Link to RVTM](https://docs.google.com/spreadsheets/d/1Snk9OvwHzofBZHcQpEKULAewQo0Vfr1z6qk8aKnFKx8/edit?usp=sharing)
 
+## Configuration files can be found in the `<> Code` section.
+
 # IP Address Table
 | Name   	| LAN IP Address 	|
 |---	|---	|
@@ -17,7 +19,6 @@
 | WS2    	| DHCP           	|
 | Docker 	| 172.16.1.5     	|`
 
-## Configuration files can be found in the `<> Code` section.
 
 ***
 
