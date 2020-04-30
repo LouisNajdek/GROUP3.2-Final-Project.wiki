@@ -122,7 +122,7 @@ Hostname changed to ws1, IP address is set to DHCP. Joined to the domain.
 # DFS1
 
 IPv4 Address: 172.16.1.22 \
-sconfig and set up the networking \
+`sconfig` and set up the networking \
 change hostname then join the domain \
 `powershell` \
 `Install-WindowsFeature File-Services`
@@ -148,7 +148,7 @@ configure `/etc/dhcp/dhcpd.conf` so that it looks like [this](https://github.com
 `passwd final` \
 `usermod -aG wheel final` \
 `vi /etc/sudoers.d/final` \
-in the file input: `final ALL=(ALL) NOPASSWD: ALL` \
+in the file input: `final ALL=(ALL) NOPASSWD: ALL`
 
 
 ***
@@ -217,8 +217,8 @@ add an A record on dns manager for docker \
 If you want to edit some of the settings for the install such as database names and passwords:
 `cd /passbolt_docker/env` \
 Edit `mysql.env` and `passbolt.env` to look something like these: \
-[mysql.env](https://github.com/brian-anderson01/SYS-265-Tech-Journal/blob/master/docker01/mysql.env) \
-[passbolt.env](https://github.com/brian-anderson01/SYS-265-Tech-Journal/blob/master/docker01/passbolt.env)
+[mysql.env](https://github.com/LouisNajdek/GROUP3.2-Final-Project/blob/master/docker/mysql.env) \
+[passbolt.env](https://github.com/LouisNajdek/GROUP3.2-Final-Project/blob/master/docker/passbolt.env)
 
 `docker-compose -f docker-compose.yml up` \
 wait for the install to finish then on wks go to http://docker and it should bring you to passbolt.
