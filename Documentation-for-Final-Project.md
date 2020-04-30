@@ -61,6 +61,8 @@ Within powershell: \
 dc3 is now acting as a backup domain controller. On systems in the LAN set primary DNS to dc1 and secondary to dc2.
 
 
+***
+
 # MGMT 1
 
 Administrator Password: Ch@mpl@1n!20
@@ -81,27 +83,39 @@ In DNS manager created forward and reverse lookup zones for dc1, mgmt1, and fw1.
 louis.najdek and louis.najdek-adm, both have Ch@mpl@1n!20 password
 
 
+***
+
 # DHCP1
 IPv4 Address: 172.16.1.10 \
 Edit /etc/sysconfig/network-scripts/ifcfg-ens192 to change configurations, then use `hostnamectl set-hostname dhcp1` to change hostname. \
 `sudo yum install dhcp`
 
+***
+
 # Workstation 1
 
 Currently joined with static IP 172.16.1.20, is domain joined.
 
+***
+
 # DFS1
 
 IPv4 Address: 172.16.1.22
+
+***
 
 # util
 
 IPv4 Address: 172.16.1.15
 
 
+***
+
 # WS2
 setup ws2 networking with dhcp
 set hostname and join the domain
+
+***
 
 # dhcp2
 configure network and change hostname.
@@ -110,6 +124,8 @@ configure `/etc/dhcp/dhcpd.conf` so that it looks like [this](https://github.com
 `systemctl enable dhcpd` \
 `systemctl start dhcpd`
 
+***
+
 # Setting up ansible on dhcp1 and dhcp2
 `useradd final` \
 `passwd final` \
@@ -117,6 +133,8 @@ configure `/etc/dhcp/dhcpd.conf` so that it looks like [this](https://github.com
 `vi /etc/sudoers.d/final` \
 in the file input: `final ALL=(ALL) NOPASSWD: ALL` \
 
+
+***
 
 # mgmt2
 `cd /etc/netplan` \
@@ -142,6 +160,8 @@ final user can now elevate to root without password
 `ssh-copy-id -i ~/.ssh/id_rsa final@dhcp2`
 
 
+***
+
 # util
 
 `yum install sssd realmd oddjob oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation openldap-clients policycoreutils-python -y`
@@ -153,6 +173,8 @@ updated /etc/sssd/sssd.conf so fqdn not required for user accounts
 `use_fully_qualified_names = False`
 
 `fallback_homedir = /home/%u`
+
+***
 
 # Docker
 Setup networking and change host name \
