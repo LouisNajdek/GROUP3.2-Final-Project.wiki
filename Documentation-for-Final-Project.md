@@ -114,7 +114,7 @@ Edit /etc/sysconfig/network-scripts/ifcfg-ens192 to change configurations, then 
 
 # Workstation 1
 
-Currently joined with static IP 172.16.1.20, is domain joined.
+Hostname changed to ws1, IP address is set to DHCP
 
 ***
 
