@@ -17,6 +17,7 @@
 | WS2    	| DHCP           	|
 | Docker 	| 172.16.1.5     	|`
 
+##Configuration files can be found in the `<> Code` section.
 # Firewall 1
 FW1 WAN IPv4 Address: 10.0.17.32
 
