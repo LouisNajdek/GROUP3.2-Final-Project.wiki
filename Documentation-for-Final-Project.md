@@ -109,7 +109,7 @@ Install Remote Server Administration Tools
 IPv4 Address: 172.16.1.10 \
 Edit /etc/sysconfig/network-scripts/ifcfg-ens192 to change configurations, then use `hostnamectl set-hostname dhcp1` to change hostname. \
 `sudo yum install dhcp` \
-configure `/etc/dhcp/dhcpd.conf` so that it looks like [this](https://github.com/LouisNajdek/GROUP3.2-Final-Project/blob/master/dhcp1/dhcpd.conf) \
+configure `/etc/dhcp/dhcpd.conf` so that it looks like [this](https://github.com/LouisNajdek/GROUP3.2-Final-Project/blob/master/dhcp1/dhcpd.conf)
 
 ***
 
