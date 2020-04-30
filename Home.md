@@ -1,1 +1,1 @@
-Welcome to the Sys2Final wiki!
+This wiki contains the documentation and configurations for our final project.
