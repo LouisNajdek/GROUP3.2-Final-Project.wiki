@@ -126,7 +126,7 @@ IPv4 Address: 172.16.1.22
 ***
 
 # WS2
-Hostname changed to ws1, IP address is set to DHCP. Joined to the domain.
+Hostname changed to ws2, IP address is set to DHCP. Joined to the domain.
 
 ***
 
