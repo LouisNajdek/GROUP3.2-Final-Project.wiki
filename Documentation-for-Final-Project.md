@@ -121,8 +121,11 @@ Hostname changed to ws1, IP address is set to DHCP. Joined to the domain.
 
 # DFS1
 
-IPv4 Address: 172.16.1.22
-
+IPv4 Address: 172.16.1.22 \
+sconfig and set up the networking \
+change hostname then join the domain \
+`powershell` \
+`Install-WindowsFeature File-Services`
 
 ***
 
