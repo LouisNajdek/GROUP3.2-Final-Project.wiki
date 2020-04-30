@@ -114,7 +114,7 @@ Edit /etc/sysconfig/network-scripts/ifcfg-ens192 to change configurations, then 
 
 # Workstation 1
 
-Hostname changed to ws1, IP address is set to DHCP
+Hostname changed to ws1, IP address is set to DHCP. Joined to the domain.
 
 ***
 
@@ -126,8 +126,7 @@ IPv4 Address: 172.16.1.22
 ***
 
 # WS2
-setup ws2 networking with dhcp
-set hostname and join the domain
+Hostname changed to ws1, IP address is set to DHCP. Joined to the domain.
 
 ***
 
