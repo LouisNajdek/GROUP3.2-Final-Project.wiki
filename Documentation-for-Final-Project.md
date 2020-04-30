@@ -7,16 +7,22 @@ FW1 WAN IPv4 Address: 10.0.17.32
 FW1 LAN: 172.16.1.2 
 
 pfsense GUI admin password: Ch@mpl@1n!20
-# DC1
+# Domain Controllers
+Due to an error, we have DC3 instead of DC2
 
-Password: Ch@mpl@1n!20
 
-`sconfig`
+***
+## Configurations
 
-Name: dc1
+Open network configurations through `sconfig` 
 
-IPv4 Address: 172.16.1.12
+Change the hostname to dc1/dc3
 
+IPv4 Address to: 172.16.1.12 for dc1 and 172.16.1.13 for dc3
+
+Primary DNS server is itself
+***
+## Installation/Setup for DC1
 Install ADDS with Powershell with the following command:
 
 `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
@@ -26,6 +32,18 @@ Install the domain forest with the following command
 `Install-ADDSForest -DomainName final.local`
 
 Domain is created with the name "final.local"
+
+## Installation/Setup for DC3
+
+Install ADDS with Powershell: \
+`Install-WindowsFeature AD-Domain-Services -IncludeManagementTools` \
+Now, set the dns server as dc1, 172.16.1.12 
+
+Within powershell: \
+`Install-ADDSDomainController -DomainName "final.local" -Credential $(Get-Credential)` _Sign in as a domain admin account_
+
+dc3 is now acting as a backup domain controller. On systems in the LAN set primary DNS to dc1 and secondary to dc2.
+
 
 # MGMT 1
 
@@ -64,20 +82,6 @@ IPv4 Address: 172.16.1.22
 
 IPv4 Address: 172.16.1.15
 
-# DC2
-### Setup as backup domain controller
-
-password: Ch@mpl@1n!20 \
-ipv4 address: 172.16.1.21 \
-
-Install ADDS with Powershell: \
-`Install-WindowsFeature AD-Domain-Services -IncludeManagementTools` \
-Now, set the dns server as dc1, 172.16.1.12 
-
-Within powershell: \
-`Install-ADDSDomainController -DomainName "final.local" -Credential $(Get-Credential)` \
-sign in as a domain admin account \
-dc2 is now acting as a backup domain controller. on systems in the lan set primary dns to dc1 and secondary to dc2. 
 
 # WS2
 setup ws2 networking with dhcp
