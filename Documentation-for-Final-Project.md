@@ -153,7 +153,7 @@ in the file input: `final ALL=(ALL) NOPASSWD: ALL` \
 # mgmt2
 `cd /etc/netplan` \
 `vi 50-cloud-init.yaml` \
-the file should look like this and then the networking is done \
+the file should look like [this](https://github.com/LouisNajdek/GROUP3.2-Final-Project/blob/master/mgmt2/50-cloud-init.yaml) and then the networking is done \
 `netplan apply` \
 `hostnamectl set-hostname mgmt2` \
 `sudo adduser final` \
