@@ -68,15 +68,16 @@ dc3 is now acting as a backup domain controller. On systems in the LAN set prima
 
 IPv4 Address: 172.16.1.14
 
-Install Remote Server Administration Tools
- ## Ansible setup for windows
-`wget https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1 ` then update the ansible controller's inventory.txt to add a [windows] and [windows:vars] section.
-
 Add dc1 to server list
 
 Created admin and nonadmin users for Louis
 
 In DNS manager created forward and reverse lookup zones for dc1, mgmt1, and fw1.
+
+
+Install Remote Server Administration Tools
+ ## Ansible setup for windows
+`wget https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1 ` then update the ansible controller's inventory.txt to add a [windows] and [windows:vars] section.
 
 
 
